@@ -1,0 +1,16 @@
+{
+    "allowlist_ips": [
+        "192.0.2.15"
+    ],
+    "allowlist_users": [
+        "ops.lead"
+    ],
+    "port_scan_port_threshold": 8,
+    "ssh_bruteforce_threshold": 5,
+    "ssh_compromise_failed_threshold": 5,
+    "ssh_stuffing_username_threshold": 4,
+    "ssh_suspicious_failed_threshold": 3,
+    "web_bruteforce_threshold": 10,
+    "web_compromise_failed_threshold": 10,
+    "web_exploitation_threshold": 3
+}

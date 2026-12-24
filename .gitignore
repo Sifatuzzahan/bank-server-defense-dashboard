@@ -1,0 +1,51 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+*secret*
+*token*
+.netrc
+
+# --- Real logs / sensitive data: never commit ---
+# Only the sanitised TEST-NET files in sample-logs/ belong in git.
+*.log
+!sample-logs/*.log
+logs/
+real-logs/
+exports/
+reports/
+blocklist-export.*
+incident-report.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Dependencies / build ---
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Local config ---
+*.local
+config.local.*
+
+# --- Python packaging / local runs ---
+*.egg-info/
+.pytest_cache/
+incident-report.md
