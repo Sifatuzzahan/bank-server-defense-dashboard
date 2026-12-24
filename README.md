@@ -367,8 +367,7 @@ Copyright © 2026 Sifatuzzahan / ATTO SHOHOJ.
 
 ## Author
 
-**Sifatuzzahan (Sifatuz)** — Cyber Security Specialist & CEO, **ATTO SHOHOJ**
-(spoken in Bangla as এত্ত সহজ), Bangladesh.
+**Sifatuzzahan** — Cyber Security Specialist & CEO, **ATTO SHOHOJ**.
 
 - Website: [www.attoshohoj.com](https://www.attoshohoj.com)
 - Focus: practical cyber-security defence and awareness for banks, institutions,
