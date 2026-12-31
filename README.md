@@ -115,6 +115,16 @@ flowchart LR
 6. **Recover**: follow the playbook — kill sessions, lock accounts, rotate credentials.
 7. **Report**: export the blocklist and download the incident report.
 
+
+## Browser dashboard (added 31 December 2026)
+
+`dashboard.py` is a browser-based dashboard that runs in your web browser
+on top of the original open-source core. Run `python dashboard.py`, then
+open http://127.0.0.1:8766/ in your browser and press **Load demo logs**,
+or paste your own
+SSH, nginx/Apache or UFW logs and press **Analyse logs**. Standard library
+only, localhost only, no live server connection.
+
 ## Quick start — demo in 2 minutes
 
 This repository contains a **clean, standalone open-source core** (Python 3,
